@@ -1,0 +1,44 @@
+/* มือถือ (กว้างไม่เกิน 640px): ใช้เมนูล่างแทนเมนูบน */
+.tabbar { display: none; }
+
+@media (max-width: 640px) {
+  a, button { -webkit-tap-highlight-color: transparent; }
+  .menubar, .topbar__wishlist { display: none; }
+  .topbar { border-bottom: 1px solid var(--line-soft); }
+  [data-page=home] .topbar { border-bottom: 0; }
+
+  .tabbar { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--white); }
+  .is-landing .tabbar { display: none; }
+  .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 54px; border-radius: 12px; color: var(--ink-2); font-size: 11px; font-weight: 500; text-align: center; text-decoration: none; }
+  .tabbar a:focus-visible { outline-offset: -3px; }
+  .tabbar .icon { width: 23px; height: 23px; }
+  .tabbar__icon { position: relative; padding: 2px 14px; border-radius: var(--radius-full); }
+  .tabbar [aria-current] { color: var(--walnut); font-weight: 600; }
+  .tabbar [aria-current] .tabbar__icon { background: #EFE8DE; }
+  .tabbar b { position: absolute; top: -3px; right: 2px; min-width: 18px; padding: 0 5px; border-radius: var(--radius-full); background: var(--walnut); color: var(--white); font-size: 11px; line-height: 18px; }
+
+  /* เว้นที่ท้ายหน้าไม่ให้เมนูล่างบัง */
+  #site { padding-bottom: calc(63px + env(safe-area-inset-bottom)); }
+  html { scroll-padding-bottom: 80px; }
+
+  /* หมวดสินค้า: ปัดไปด้านข้าง */
+  .category-tabs { display: flex; margin-inline: calc(-1 * var(--gutter)); margin-bottom: 14px; padding: 4px var(--gutter); overflow-x: auto; scrollbar-width: none; }
+  .category-tabs { position: relative; }
+  .category-tabs::-webkit-scrollbar { display: none; }
+  .category-tab { flex: 0 0 92px; }
+
+  /* ตัวกรอง: พับไว้จนกว่าจะกด */
+  #page-furniture .with-sidebar { gap: 14px; }
+  .filter-toggle { display: inline-flex; gap: 8px; align-self: flex-start; }
+  .filter-toggle b { min-width: 20px; border-radius: var(--radius-full); background: var(--walnut); color: var(--white); font-size: 12px; line-height: 20px; }
+  .filter-toggle[aria-expanded=true] .caret { transform: rotate(180deg); }
+  .filters__panel { display: none; padding: 16px; border: 1px solid var(--line-soft); border-radius: var(--radius-card); }
+  .filters__panel.is-open { display: flex; }
+  .filter-done { position: sticky; z-index: 5; bottom: calc(76px + env(safe-area-inset-bottom)); display: inline-flex; }
+  #furniture-title { scroll-margin-top: 16px; }
+
+  /* ทางลัดไปวัสดุ: ปัดไปด้านข้าง */
+  .jump { margin-inline: calc(-1 * var(--gutter)); padding-left: var(--gutter); }
+  .jump__list { flex-wrap: nowrap; padding: 4px var(--gutter) 4px 4px; overflow-x: auto; scrollbar-width: none; }
+  .jump__list .pill { flex-shrink: 0; }
+}

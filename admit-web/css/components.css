@@ -1,0 +1,104 @@
+/* ชิ้นส่วนที่ใช้ซ้ำ เรียงตาม Design System หัวข้อ 04 */
+.icon { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.icon--out { width: 14px; height: 14px; margin-left: 5px; stroke-width: 2.2; vertical-align: -1px; }
+.nowrap { white-space: nowrap; }
+
+/* ---------- ปุ่ม ---------- */
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 8px 24px; border: 1px solid var(--walnut); border-radius: var(--radius-full); background: var(--walnut); color: var(--warm-white); font-weight: 500; text-align: center; text-decoration: none; }
+.button:hover { background: #5C4333; }
+.button--small { min-height: 44px; padding: 6px 20px; font-size: 14px; }
+.button--mini { min-height: 44px; padding: 4px 16px; font-size: 13px; }
+.button--outline { background: var(--white); color: var(--walnut); }
+.button--outline:hover { background: var(--linen); }
+.button[aria-pressed=true] .icon { fill: currentColor; }
+.button-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.link-button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--walnut); font-weight: 500; font-size: 13px; text-decoration: underline; }
+
+.pill, .select { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 16px; border: 1px solid var(--line); border-radius: var(--radius-full); background: var(--white); color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; }
+.pill:hover { background: var(--warm-white); }
+.pill[aria-pressed=true], .pill[aria-current] { border-color: var(--walnut); background: var(--linen); }
+.pill-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.select { max-width: 100%; cursor: pointer; }
+.select--add { border: 1px dashed var(--gold); color: #7A5230; }
+
+.round { width: 44px; height: 44px; flex-shrink: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--ink-2); }
+.round:hover { background: var(--linen); }
+.heart { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--white); color: var(--red); }
+.heart[aria-pressed=true] .icon { fill: currentColor; }
+
+.stepper { display: flex; align-items: center; border: 1px solid var(--line); border-radius: var(--radius-full); font-weight: 600; font-variant-numeric: tabular-nums; }
+.stepper button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; font-size: 18px; }
+.stepper button:hover { background: var(--linen); }
+.stepper button[aria-disabled=true] { color: #B9B1A8; cursor: default; background: none; }
+.stepper span { min-width: 22px; text-align: center; }
+
+/* ---------- ปุ่มไปร้าน ---------- */
+.store-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 14px 4px 6px; border: 1px solid var(--line); border-radius: var(--radius-full); background: var(--white); color: var(--ink); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.store-link:hover { border-color: var(--walnut); }
+.store-badge { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%; color: var(--white); font-size: 10px; }
+.store-link--large { font-size: 14px; white-space: normal; }
+.store-link--large .store-badge { width: 32px; height: 32px; font-size: 11px; }
+
+/* ---------- ป้าย ---------- */
+.badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.badge { padding: 2px 12px; border-radius: var(--radius-full); background: var(--linen); color: var(--walnut); font-size: 12px; font-weight: 600; }
+.badge--green { background: var(--green-bg); color: var(--green-text); }
+.badge--white { background: var(--white); color: var(--ink-2); }
+.badge--muted { color: var(--ink-2); }
+.tag { color: var(--oak); font-size: 12px; font-weight: 600; }
+
+/* ---------- ช่องกรอก ---------- */
+.input { width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius-input); background: var(--white); }
+.input--round { padding: 0 18px; border-radius: var(--radius-full); }
+input::placeholder { color: var(--ink-2); opacity: 1; }
+input[type=search] { -webkit-appearance: none; appearance: none; }
+input[type=checkbox] { width: 20px; height: 20px; flex-shrink: 0; margin: 0; accent-color: var(--walnut); }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
+.check--row { justify-content: space-between; gap: 20px; }
+.field-inline { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+@media (max-width: 640px) { input:not([type=checkbox]) { font-size: 16px; } /* กัน iOS ซูมเอง */ }
+
+/* ---------- การ์ด ---------- */
+.card { border: 1px solid var(--line-soft); border-radius: var(--radius-card); background: var(--white); }
+.panel { padding: 18px 22px; border-radius: var(--radius-card); background: var(--linen); font-size: 14px; }
+.empty { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 48px 24px; border-radius: var(--radius-large); background: var(--linen); text-align: center; }
+.grid { display: grid; gap: 20px; }
+.grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.product-name { color: var(--ink); font-weight: 500; text-decoration: none; }
+.product-name:hover { text-decoration: underline; }
+.product-card { display: flex; flex-direction: column; overflow: hidden; transition: box-shadow .2s; }
+.product-card:hover { box-shadow: var(--shadow-soft); }
+.product-card__photo { position: relative; background: var(--linen); }
+.product-card__photo img { width: 100%; height: 190px; padding: 14px; object-fit: contain; mix-blend-mode: multiply; }
+.product-card__photo .heart { position: absolute; top: 10px; right: 10px; }
+.product-card__photo .badge { position: absolute; top: 12px; left: 12px; }
+.product-card__body { display: flex; flex: 1; flex-direction: column; gap: 2px; padding: 14px 16px; }
+.product-card__buy { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; margin-top: auto; padding-top: 4px; }
+
+/* แถวสินค้าในรายการ */
+.rows { overflow: hidden; }
+.row { display: flex; align-items: center; gap: 12px; padding: 10px 16px; }
+.row + .row { border-top: 1px solid var(--line-soft); }
+.row__text { display: flex; flex: 1; flex-direction: column; min-width: 0; line-height: 1.4; }
+.thumb { width: 76px; height: 50px; flex-shrink: 0; border-radius: 10px; background: var(--linen); object-fit: contain; mix-blend-mode: multiply; }
+
+/* ---------- เตือนเกินงบ และแถบงบ ---------- */
+.alert { display: flex; align-items: center; gap: 12px; padding: 12px 18px; border: 1px solid var(--red-line); border-radius: 16px; background: var(--red-bg); color: var(--red-text); }
+.alert .icon { width: 20px; height: 20px; stroke: var(--red); stroke-width: 2; }
+.alert__text { flex: 1; }
+.alert a { color: inherit; font-weight: 600; }
+.success { padding: 12px 14px; border-radius: 16px; background: var(--green-bg); color: var(--green-text); font-weight: 600; }
+.bar { height: 10px; overflow: hidden; border-radius: var(--radius-full); background: var(--line-soft); }
+.bar span { display: block; height: 100%; border-radius: inherit; background: var(--gold); transition: width .25s; }
+.bar.is-over span { background: var(--red); }
+
+/* ---------- สลับ เทียบราคา / เทียบวัสดุ ---------- */
+.switch { display: flex; padding: 4px; border: 1px solid var(--line); border-radius: var(--radius-full); }
+.switch a { display: flex; flex: 1; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border-radius: var(--radius-full); font-weight: 500; text-decoration: none; white-space: nowrap; }
+.switch a[aria-current] { background: var(--walnut); color: var(--warm-white); }
+
+@media (max-width: 1100px) { .grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .grid { gap: 12px; } .product-card__photo img { height: 140px; } .product-card__body { padding: 12px; } }
