@@ -1,0 +1,19 @@
+/* A0 หน้าบ้าน  พื้นหลังไล่เฉดใช้ที่หน้านี้หน้าเดียวตาม Design System */
+.is-landing { overflow: hidden; }
+.is-landing #site { position: absolute; z-index: 2; inset: 0 0 auto; visibility: hidden; background: var(--white); }
+.is-entering #site { visibility: visible; }
+
+#landing { position: fixed; z-index: 1; inset: 0; overflow: hidden; background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 62%, #F3F1ED 84%, #E9E6E0 100%); }
+#house { position: absolute; top: 0; left: 0; width: 1200px; height: 667px; transform-origin: 0 0; }
+#house img { position: absolute; top: 0; left: 0; max-width: none; }
+#house #door-open { top: 319.8px; left: 444px; width: 156px; height: 246.6px; opacity: 0; transition: opacity .6s; }
+#door { position: absolute; top: 349.8px; left: 482.4px; width: 92.4px; height: 180px; }
+.smoke { position: absolute; top: -76.7px; left: 526px; width: 90px; height: 130px; animation: rise 4s ease-in-out infinite; }
+@keyframes rise { from { transform: translateY(6px); opacity: .35; } 50% { opacity: .8; } to { transform: translateY(-10px); opacity: .35; } }
+
+.landing__top { position: absolute; top: 24px; right: var(--gutter); left: var(--gutter); display: flex; align-items: center; gap: 18px; }
+.landing__top .logo { margin-right: auto; }
+.landing__top .link-button { font-size: 15px; }
+.landing__welcome { position: absolute; top: 84px; right: 0; left: 0; color: var(--walnut); font: 600 32px/1.4 var(--serif); text-align: center; }
+@media (max-width: 700px) { .landing__welcome { top: 18vh; } }
+.is-entering .skip-link { display: none; }
