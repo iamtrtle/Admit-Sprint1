@@ -1,0 +1,46 @@
+/* ค่าจาก Design System (Admit v2): สี ตัวอักษร ระยะ มุม เงา */
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 500; font-display: swap; src: url(../assets/fonts/cormorant-500.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 600; font-display: swap; src: url(../assets/fonts/cormorant-600.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 500; font-style: italic; font-display: swap; src: url(../assets/fonts/cormorant-500-italic.woff2) format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-weight: 100 1000; font-display: swap; src: url(../assets/fonts/dm-sans.woff2) format('woff2'); }
+@font-face { font-family: 'Anuphan'; font-weight: 100 700; font-display: swap; src: url(../assets/fonts/anuphan.woff2) format('woff2'); unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC; }
+@font-face { font-family: 'Noto Serif Thai'; font-weight: 600; font-display: swap; src: url(../assets/fonts/noto-serif-thai-600.woff2) format('woff2'); unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC; }
+
+:root {
+  color-scheme: light;
+
+  /* 01 Colour */
+  --white: #FFFFFF;
+  --warm-white: #FAF9F7;   /* หัวตาราง ช่องกรอก */
+  --linen: #F7F5F2;        /* พื้นหลังรอง */
+  --line: #E6E3DD;         /* เส้นขอบปุ่มและช่องกรอก */
+  --line-soft: #EEECE7;    /* เส้นขอบการ์ด */
+  --gold: #C9A66B;         /* แถบงบ */
+  --oak: #8B6340;          /* ไอคอน ข้อความเน้น */
+  --walnut: #4A3426;       /* ปุ่มหลัก */
+  --ink: #2B2420;          /* ข้อความหลัก */
+  --ink-2: #6E635A;        /* คำอธิบาย */
+  --logo-black: #1F1D1C;
+  --red: #B3261E;          /* เกินงบเท่านั้น (และหัวใจ) */
+  --red-text: #8C1D16;
+  --red-bg: #FBE9E7;
+  --red-line: #E8B4AE;
+  --green-text: #3F5A3A;
+  --green-bg: #EEF2EA;
+
+  /* 02 Typography */
+  --serif: 'Cormorant Garamond', 'Noto Serif Thai', serif;
+  --sans: 'DM Sans', 'Anuphan', sans-serif;
+
+  /* 03 Corners, shadows */
+  --radius-input: 12px;
+  --radius-card: 20px;
+  --radius-large: 24px;
+  --radius-full: 999px;
+  --shadow-soft: 0 6px 18px rgba(74, 52, 38, .12);
+  --shadow-float: 0 24px 60px rgba(74, 52, 38, .2);
+
+  --gutter: 56px;
+}
+@media (max-width: 1100px) { :root { --gutter: 32px; } }
+@media (max-width: 640px) { :root { --gutter: 16px; } }
